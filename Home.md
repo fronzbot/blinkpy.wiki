@@ -97,13 +97,13 @@ After this, create a pull request from the newly created branch into dev. When t
 
 blinkpy/helpers/constants.py should be updated with dev version number now.
 
-After merging PR, do the following:
+# Tagging dev branch
+Periodically add tags to dev branch:
 ```
 git pull origin dev
 git tag -a v0.9.0.dev0 -m 'v0.9.0.dev0'
 git push --tags origin dev
 ```
-With the release tag created, the new release can be built and uploaded to the package repository.
 
 # Deploy
 ```bash
