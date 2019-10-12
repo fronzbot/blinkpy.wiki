@@ -96,9 +96,12 @@ git push origin merge_v0.9.0_into_dev
 After this, create a pull request from the newly created branch into dev. When the pull request is merged delete the release and the merging branch. Note that you may have to remove the branch protection from the release branch first on Github.
 
 blinkpy/helpers/constants.py should be updated with dev version number now.
+
+After merging PR, do the following:
 ```
-git push origin :release_v0.9.0
-git push origin :merge_v0.9.0_into_dev
+git pull origin dev
+git tag -a v0.9.0.dev0 -m 'v0.9.0.dev0'
+git push --tags origin dev
 ```
 With the release tag created, the new release can be built and uploaded to the package repository.
 
